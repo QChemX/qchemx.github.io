@@ -146,6 +146,22 @@ This page was generated automatically.
 
 ---
 
+### Dynamic Interaction Response Spectra Reveal the Modal Organization of Intermolecular Interactions
+
+**Authors:** Unknown  
+
+**Journal:** The Journal of Physical Chemistry Letters  
+
+**Published Date:** 2026-12-17  
+
+**DOI:** [10.1021/acs.jpclett.6c02763.s001](https://doi.org/10.1021/acs.jpclett.6c02763.s001)  
+
+**Citation Link:** [https://doi.org/10.1021/acs.jpclett.6c02763](https://doi.org/10.1021/acs.jpclett.6c02763)  
+
+
+
+---
+
 ### Carbon Nitride-Supported Single-Atom Catalysts: Integration of Structure and Mechanisms in Catalytic Oxidation and Reduction Reactions
 
 **Authors:** Jingkai Lin, Wenjie Tian, Hengyue Xu, Hongqi Sun, Huayang Zhang, Shaobin Wang  
@@ -157,22 +173,6 @@ This page was generated automatically.
 **DOI:** [10.1021/acs.chemrev.6c00663](https://doi.org/10.1021/acs.chemrev.6c00663)  
 
 **Citation Link:** [https://doi.org/10.1021/acs.chemrev.6c00663](https://doi.org/10.1021/acs.chemrev.6c00663)  
-
-
-
----
-
-### Dynamic Interaction Response Spectra Reveal the Modal Organization of Intermolecular Interactions
-
-**Authors:** Hengyue Xu  
-
-**Journal:** The Journal of Physical Chemistry Letters  
-
-**Published Date:** 2026-10-23  
-
-**DOI:** [10.1021/acs.jpclett.6c02763](https://doi.org/10.1021/acs.jpclett.6c02763)  
-
-**Citation Link:** [https://doi.org/10.1021/acs.jpclett.6c02763](https://doi.org/10.1021/acs.jpclett.6c02763)  
 
 
 
